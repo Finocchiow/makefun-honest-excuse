@@ -3,8 +3,8 @@ import os
 
 LINE = (
     "I missed it because I said 'almost done' at 10, believed myself, "
-    "and took lunch; the work stayed twenty minutes from done for the "
-    "next seven hours."
+    "and took lunch; it stayed twenty minutes from done for seven "
+    "hours while Ms. Hart kept refreshing the shared doc."
 )
 
 def main():
